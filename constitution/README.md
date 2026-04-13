@@ -1,5 +1,14 @@
 # Provisional Constitution of the Federal Republic of Somalia (2012)
 
+> **Superseded.** This is the English text of the Provisional Constitution as adopted on 1 August 2012. It was
+> amended in 2024 (Chapters 1 to 4, Sharci Lr. 24 of 31 March 2024) and 2026 (Chapters 5 to 15 and Articles 13(1),
+> 16, 28(2), 49, 50 and 54, Sharci Lr. 50 of 8 March 2026), and promulgated as the Constitution of the Federal
+> Republic of Somalia (Sharci Lr. 51 of 8 March 2026; Official Bulletin of 14 March 2026), in force from 2026-04-13.
+> The text in force is the Somali text in [../constitution-somali/](../constitution-somali/README.md); no official English text of the
+> amendments had been published when checked on 2026-12-10. The Federal Government applies the amended text;
+> Puntland and some other federal member states reject the 2024 and 2026 amendments and hold that the 2012 text
+> remains in force.
+
 Provisional Constitution · 1 versions, from 2012-08-01 (latest in force: 2012-08-01) · <https://parliament.gov.so/wp-content/uploads/2024/12/Provisional-Constitution-2012.pdf>
 
 | Provision | File | Changes | Last changed |
