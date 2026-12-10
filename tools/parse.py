@@ -77,6 +77,6 @@ corpus = {
  'decisions': ['English is built: the PDF is the English version of the Provisional Constitution; the parliament site also holds a Somali text, not used.',
    'One version dated 2012-08-01, the adoption date on the cover. Later amendments are not published as a consolidated text on the source.',
    'Chapter and Title headings are kept at the start of the article that follows them; line wraps are joined into paragraphs.'],
- 'ai_use': ['Claude Code wrote the parser; it did not write or alter any legal text. 0 model calls at data-build time.']}
+ 'ai_use': ['An AI model wrote the parser; it did not write or alter any legal text. 0 model calls at data-build time.']}
 (here / 'corpus.json').write_text(json.dumps(corpus, ensure_ascii=False, indent=1) + chr(10), encoding='utf8', newline=chr(10))
 print(len(units), 'units')

@@ -81,7 +81,7 @@ The Constitution is credited to its publisher, the Federal Parliament of Somalia
 
 See [`LICENSE`](LICENSE). The Federal Parliament states no licence for the Constitution, which is reproduced with attribution; laws are not protected by copyright under Article 5 of the Somali Copyright Law (Law No. 66 of 7 September 1977), though whether that law is still applied is not settled. Lexifina's arrangement, commit messages and tools are dedicated to the public domain (CC0 1.0); FAOLEX's terms are in the licence file.
 
-No model wrote, translated or corrected legal text, and no model runs at build time; the scripts were written by Claude Code under Lexifina's direction, and the Penal Code was read by OCR (see [`REPRODUCE.md`](REPRODUCE.md)).
+No model wrote, translated or corrected legal text, and no model runs at build time; the scripts were written by an AI model under Lexifina's direction, and the Penal Code was read by OCR (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
